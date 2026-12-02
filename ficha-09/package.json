@@ -1,0 +1,17 @@
+{
+  "name": "twa-ficha09",
+  "version": "1.0.0",
+  "description": "TWA Ficha 09 — the catalog API, structured: server/app/config split, .env, zod schemas, one error handler",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch src/server.js",
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "check": "node check.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  }
+}

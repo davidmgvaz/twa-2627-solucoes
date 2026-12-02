@@ -14,5 +14,7 @@
 | 05 | Componentes e formulários: props/emits, formulário com validação, composable `useLoad`, watch · Components and forms: props/emits, a validated form, a `useLoad` composable, watch | 27/10/2026 | [`ficha-05/`](ficha-05/) |
 | 06 | Rotas e paginação: Vue Router, store de módulo, a página no URL · Routes and pagination: Vue Router, a module store, the page in the URL | 03/11/2026 | [`ficha-06/`](ficha-06/) |
 | 08 | Uma API REST com Express: o outro lado do fetch, rotas, corpo JSON, Router, middleware · A REST API with Express: the other side of fetch, routes, JSON body, Router, middleware | 17/11/2026 | [`ficha-08/`](ficha-08/) |
+| 09 | Estrutura, validação e erros: server/app/config, `.env`, zod, um error handler · Structure, validation and errors: server/app/config split, `.env`, zod, one error handler | 24/11/2026 | [`ficha-09/`](ficha-09/) |
+| 10 | MongoDB com Mongoose: `db.js`, modelo, seed, `ref` + `populate`, dois erros novos · MongoDB with Mongoose: `db.js`, a model, a seed, `ref` + `populate`, two new errors | 01/12/2026 | [`ficha-10/`](ficha-10/) |
 
-Requisitos · Requirements: Node.js 22 LTS, npm 10, Git. Cada pasta tem o seu README com os comandos · each folder's README has the commands.
+Requisitos · Requirements: Node.js 22 LTS, npm 10, Git; MongoDB Community 8 a partir da Ficha 10 · from Ficha 10 on. Cada pasta tem o seu README com os comandos · each folder's README has the commands.
